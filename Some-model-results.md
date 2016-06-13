@@ -36,3 +36,31 @@
 * Mean Squared Errors = 2.152131
 * Mean Average Prediction Error = 1.002731
 * Max Absolute Prediction Error = 14.12313
+
+# Single XGBOOST
+`xg_train <- xgb.DMatrix(model.matrix(~zona + area + sottoarea + prod + giorno_mese + giorno_settimana + giorno_anno + mese + settimana_anno + anno + weekend + stagione + key + primo_del_mese, data=data_train),
+                        label=data_train$vendite, missing=NA)`
+
+## nrounds = 45
+* Mean Squared Errors = 2.823726
+* Mean Average Prediction Error = 1.22933
+* Max Absolute Prediction Error = 15.02525
+
+## nrounds = 90
+* Mean Squared Errors = 2.4081314682658
+* Mean Average Prediction Error = 1.09154139012098
+* Max Absolute Prediction Error = 14.2136256694794
+
+# Multi XGBOOST model, one per "key"
+`xg_train <- xgb.DMatrix(model.matrix(~prod + giorno_mese + giorno_settimana + giorno_anno + mese + settimana_anno + anno + weekend + stagione + primo_del_mese, data=data_train),
+                        label=data_train$vendite, missing=NA)`
+
+## nrounds = 45
+* Mean Squared Errors = 2.36691093523338
+* Mean Average Prediction Error = 1.01909081825159
+* Max Absolute Prediction Error = 14.4696068763733
+
+## nrounds = 90
+* Mean Squared Errors = 2.53062956172964
+* Mean Average Prediction Error = 1.0515953262647
+* Max Absolute Prediction Error = 14.5392968654633
