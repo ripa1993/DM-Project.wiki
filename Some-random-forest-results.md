@@ -31,3 +31,8 @@
 * Sum of Squared Errors = 2.188546
 * Mean Average Prediction Error = 1.010046
 * Max Absolute Prediction Error = 14.14896
+
+## num.trees = 400
+* Sum of Squared Errors = 2.187288
+* Mean Average Prediction Error = 1.01425
+* Max Absolute Prediction Error = 13.99973
