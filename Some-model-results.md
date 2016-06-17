@@ -77,6 +77,10 @@
 * Mean Average Prediction Error = 0.3843503
 * Max Absolute Prediction Error = 1.570341
 
+# Sarima with exogen input, temporary results:
+       mse      mape  max_ape
+ 1.931159 0.3273186 1.527561
+
 ## Optimization method: CSS:
 * Mean Squared Errors: 3.121923
 
