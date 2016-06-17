@@ -4,6 +4,10 @@
 
 `data_test <- filter(dataset_polimi, anno==2016 & giorno_anno >130)`
 
+ * Option 2:
+ train <- filter(dataset, data <= max(data) - prediction_length)
+ test <- filter(dataset, data > max(data) - prediction_length)
+
 # Single Random Forest model
 
 `rfs_model <- ranger(rfs_train,
@@ -64,3 +68,10 @@
 * Mean Squared Errors = 2.53062956172964
 * Mean Average Prediction Error = 1.0515953262647
 * Max Absolute Prediction Error = 14.5392968654633
+
+# Sarima (2,1,2)(1,1,1)_7 + (0,0,0)(1,1,1)_6 + (0,0,0)(1,1,1)_5
+
+## A model for each subarea.
+## SSE:
+* ML-CSS: 3.066661
+* CSS: 3.121923
