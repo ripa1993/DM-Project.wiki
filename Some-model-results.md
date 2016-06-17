@@ -1,3 +1,7 @@
+# Notes: 
+* Area 20 is full of zeros
+* Area 100, prod.2 is fucked up
+
 # Dataset splitting
 
 `data_train <- filter(dataset_polimi, anno < 2016 | giorno_anno <= 130)`
