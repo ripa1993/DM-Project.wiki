@@ -72,6 +72,11 @@
 # Sarima (2,1,2)(1,1,1)_7 + (0,0,0)(1,1,1)_6 + (0,0,0)(1,1,1)_5
 
 ## A model for each subarea.
-## SSE:
-* ML-CSS: 3.066661
-* CSS: 3.121923
+## Optimization method: ML-CSS:
+* Mean Squared Errors: 3.054125
+* Mean Average Prediction Error = 0.3843503
+* Max Absolute Prediction Error = 1.570341
+
+## Optimization method: CSS:
+* Mean Squared Errors: 3.121923
+
