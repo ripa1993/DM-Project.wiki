@@ -87,8 +87,9 @@
 
 ### Sarima (1,1,1)(1,1,1)_7 + (0,0,0)(1,1,1)_6 + (0,0,0)(1,1,0)_5
 ### Sarima with exogen input, (1,0,2)(2,2,5)_7, CSS:
- mse       median_se  mape       max_ape
- 2.843816  8190.191   0.3805046  1.61683
+ * mse: 2.843816 
+ * mape: 0.380504 
+ * max_ape: 1.61683  
 
 ## Optimization method: CSS:
 * Mean Squared Errors: 3.121923
