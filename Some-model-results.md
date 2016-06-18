@@ -73,7 +73,7 @@
 * Mean Average Prediction Error = 1.0515953262647
 * Max Absolute Prediction Error = 14.5392968654633
 
-# Sarima (2,1,2)(1,1,1)_7 + (0,0,0)(1,1,1)_6 + (0,0,0)(1,1,1)_5
+# Sarima (2,1,2)(1,1,1)_7 + (0,0,0)(1,1,1)_6 + (0,0,0)(1,1,0)_5
 
 ## A model for each subarea.
 ## Optimization method: ML-CSS:
@@ -81,9 +81,14 @@
 * Mean Average Prediction Error = 0.3843503
 * Max Absolute Prediction Error = 1.570341
 
-# Sarima with exogen input, temporary results:
+# Sarima with exogen input, "fake" results:
        mse      mape  max_ape
  1.931159 0.3273186 1.527561
+
+# Sarima (1,1,1)(1,1,1)_7 + (0,0,0)(1,1,1)_6 + (0,0,0)(1,1,0)_5
+# Sarima with exogen input, (1,0,2)(2,2,5)_7, CSS:
+ mse       median_se  mape       max_ape
+ 2.843816  8190.191   0.3805046  1.61683
 
 ## Optimization method: CSS:
 * Mean Squared Errors: 3.121923
