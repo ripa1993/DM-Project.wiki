@@ -1,6 +1,6 @@
-subarea_20_p1 <- filter(dataset_polimi, Sottoarea == "Sottoarea_20", Categoria_prodotto == "Prodotto_1")
+    subarea_20_p1 <- filter(dataset_polimi, Sottoarea == "Sottoarea_20", Categoria_prodotto == "Prodotto_1")
 
-subarea_20_p2 <- filter(dataset_polimi, Sottoarea == "Sottoarea_20", Categoria_prodotto == "Prodotto_2")
+    subarea_20_p2 <- filter(dataset_polimi, Sottoarea == "Sottoarea_20", Categoria_prodotto == "Prodotto_2")
 
 * Are these two time series white noise (or deterministic signals)?
 Null hypothesis: the signal is made of independent observations.
