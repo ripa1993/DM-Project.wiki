@@ -6,11 +6,11 @@
 Null hypothesis: the signal is made of independent observations.
 Low p-value -> we can safely reject the null hypothesis
 
-    Box.test(subarea_20_p1$Vendite)
+       Box.test(subarea_20_p1$Vendite)
 
 * X-squared = 0.057371, df = 1, p-value = 0.8107
 
-    Box.test(subarea_20_p2$Vendite)
+       Box.test(subarea_20_p2$Vendite)
 
 * X-squared = 0.0046295, df = 1, p-value = 0.9458
 
