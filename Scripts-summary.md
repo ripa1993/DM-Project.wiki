@@ -64,6 +64,18 @@
 ## predictions.R
 * first test on the various models
 
+## predizione_aziendale_sarima_step2.R
+* prediction of "vendite_giorn_prod" for the predset
+
+## predset_cluster_merge_step5.R
+* adding clusters to prediction set
+
+## predset_creation_step3.R
+* creation of prediction set
+
+## predset_preparation_step4.R
+* data preparation on prediction set
+
 ## sarima_v2.R
 * prediction using sarima
 * result evaluation
@@ -78,3 +90,14 @@
 * plot average sales by month and product
 * plot average sales by season and product
 * plot average sales by zone and product
+
+## vendite_giornaliere_step1.R
+* aggregate daily sales
+
+## xgboost.R
+* old
+
+## xgboost_temp.R
+* single model prediction
+* multiple model prediction
+* crossvalidation
