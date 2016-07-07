@@ -78,6 +78,7 @@
 
 #### sarima_v2.R
 * prediction using sarima
+* compute future cumulative sales
 * result evaluation
 
 #### scoring functions.R
