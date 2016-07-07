@@ -76,6 +76,9 @@
 #### predset_preparation_step4.R
 * data preparation on prediction set
 
+#### sarima.R
+* (outdated)
+
 #### sarima_v2.R
 * prediction using sarima
 * compute future cumulative sales
@@ -96,7 +99,7 @@
 * aggregate daily sales
 
 #### xgboost.R
-* old
+* (outdated)
 
 #### xgboost_temp.R
 * single model prediction
