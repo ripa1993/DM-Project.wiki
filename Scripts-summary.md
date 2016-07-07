@@ -3,11 +3,11 @@
 
 * Modify the original dataset and build an appropriate dataset for forecasting.
 
-data preparation.R -> data preparation pt1.5.R -> data preparation pt2.R -> cumulative sum.R ->
--> missing_values_and_outliers_predictions.R -> adding_gps.R ->
--> plotting maps and clustering.R -> add_holiday.R -> vendite_giornaliere_step1.R -> 
--> predizione_aziendale_sarima_step2.R -> add_overall_prediction_to_dataset.R -> predset_creation_step3.R 
--> predset_preparation_step4.R -> predset_cluster_merge_step5.R
+data preparation.R **->** data preparation pt1.5.R **->** data preparation pt2.R **->** cumulative sum.R 
+**->** missing_values_and_outliers_predictions.R **->** adding_gps.R
+**->** plotting maps and clustering.R **->** add_holiday.R **->** vendite_giornaliere_step1.R
+**->** predizione_aziendale_sarima_step2.R **->** add_overall_prediction_to_dataset.R **->** predset_creation_step3.R 
+**->** predset_preparation_step4.R **->** predset_cluster_merge_step5.R
 
 ***
 
